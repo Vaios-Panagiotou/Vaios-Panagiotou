@@ -97,14 +97,13 @@
 - **[Robot Coins](https://github.com/Alphawastaken/robot-coins)** — Implemented and compared recursive, memoized, and iterative dynamic programming solutions to a grid-based optimization problem.  
   ↳ `C` `Dynamic Programming` `Complexity Analysis`
 
-- **[MIPS Study Pack](https://github.com/Alphawastaken/Mips-study-pack)** — Assembly programming exercises covering low-level programming and computer architecture.  
-  ↳ `MIPS Assembly` `Registers` `Computer Architecture`
-
 #### Web Development
+
+- **[AuraBooking](https://github.com/Vaios-Panagiotou/AuraBooking)** — Developed a full-stack event booking and management platform featuring role-based access, ticket management, event discovery, and personalized machine learning recommendations.  
+  ↳ `React` `FastAPI` `PostgreSQL` `Tailwind CSS` `REST APIs` `Machine Learning`
 
 - **[Care4Pets](https://github.com/Vaios-Panagiotou/Care4Pets)** — Built a veterinary management dashboard using React, Material UI, Context API, and JSON Server.  
   ↳ `React 18` `Material UI` `Context API` `REST APIs`
-
 ---
 
 <p align="center">

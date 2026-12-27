@@ -100,7 +100,9 @@
 #### Web Development
 
 - **[AuraBooking](https://github.com/Vaios-Panagiotou/AuraBooking)** — Developed a full-stack event booking and management platform featuring role-based access, ticket management, event discovery, and personalized machine learning recommendations.  
-  ↳ `React` `FastAPI` `PostgreSQL` `Tailwind CSS` `REST APIs` `Machine Learning`
+  ↳ `React` `Vite` `Axios` `React Router` `FastAPI`
+  `SQLAlchemy` `MySQL` `JWT Authentication`
+  `Biased Matrix Factorization`
 
 - **[Care4Pets](https://github.com/Vaios-Panagiotou/Care4Pets)** — Built a veterinary management dashboard using React, Material UI, Context API, and JSON Server.  
   ↳ `React 18` `Material UI` `Context API` `REST APIs`

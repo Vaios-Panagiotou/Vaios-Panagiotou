@@ -34,18 +34,29 @@
 
 <p align="center">
   <img
-    src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=19&pause=1200&color=58A6FF&center=true&vCenter=true&width=800&lines=Computer+Science+Student+at+NKUA;Machine+Learning+%26+NLP;Software+Engineering+%26+Algorithms;Python+%7C+C%2B%2B+%7C+AI"
-    alt="About animation"
+    src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=19&pause=1200&color=58A6FF&center=true&vCenter=true&width=800&lines=Software+Engineer+Intern+%40+Renesas;Computer+Science+Undergraduate+%40+NKUA;C%2B%2B+%7C+Python+%7C+Machine+Learning;Systems+Engineering+%26+Artificial+Intelligence"
+    alt="About Me animation"
   />
 </p>
 
 <p align="center">
-  Computer Science student at NKUA with an interest in
-  artificial intelligence, machine learning, and software engineering.<br>
-  Experienced in academic and personal projects involving NLP,
-  search algorithms, and systems programming in Python and C/C++.
+  Computer Science undergraduate at the National and Kapodistrian
+  University of Athens (NKUA), currently working as a Software Engineer
+  Intern at Renesas Electronics.
+  <br><br>
+  Hands-on experience in C++, Python, software development, automated
+  testing, and machine learning.
+<strong>1st place in two AI-2 DL for NLP 2025
+  Kaggle competitions</strong>:
+  <br>
+  <strong>BERT:</strong> 0.88565 (1st / 174 participants) &nbsp;|&nbsp;
+  <strong>DistilBERT:</strong> 0.86598 (1st / 168 participants).
+  <br><br>
+  Interested in systems engineering, algorithms, artificial intelligence,
+  and building efficient, reliable software.
 </p>
 
+---
 
 ---
 
@@ -67,22 +78,33 @@
 
 ---
 
-### Featured Work & Projects
+## Featured Work & Projects
 
-#### AI & Machine Learning
+### AI & Machine Learning
 
-- **[BERT & DistilBERT Sentiment Classification](https://github.com/Vaios-Panagiotou/tweet-sentiment-classifiers-bert-distilbert)** — Fine-tuned transformer models for tweet sentiment analysis. Achieved **1st place in both BERT and DistilBERT tracks** of the AI-2 DL for NLP 2025 Kaggle competitions.  
-  ↳ `Python` `PyTorch` `Hugging Face` `Fine-tuning` `t-SNE`
+- **[BERT & DistilBERT Sentiment Classification](https://github.com/Vaios-Panagiotou/tweet-sentiment-analysis-with-BERT-and-DistilBERT)**  
+  Fine-tuned transformer models for tweet sentiment classification, achieving **1st place in both AI-2 DL for NLP 2025 Kaggle competitions**:
+  - **BERT:** 0.88565 — 1st out of 174 participants
+  - **DistilBERT:** 0.86598 — 1st out of 168 participants
 
-- **[Berkeley AI Pacman](https://github.com/Vaios-Panagiotou/berkeley-ai-pacman-projects)** — Implemented intelligent agents using search algorithms, adversarial search, constraint satisfaction, and reinforcement learning.  
-  ↳ `A* Search` `Minimax` `Expectimax` `CSP` `Reinforcement Learning`
+  `Python` `PyTorch` `Hugging Face` `BERT` `DistilBERT` `Fine-tuning` `t-SNE`
 
-- **[NLP Sentiment Analysis](https://github.com/Alphawastaken/sentiment-nlp-deep)** — Explored deep learning approaches to sentiment classification using neural network architectures.  
-  ↳ `CNN/RNN` `Data Preprocessing` `Model Evaluation`
+- **[NLP Sentiment Analysis](https://github.com/Alphawastaken/sentiment-nlp-deep)**  
+  Explored deep learning approaches to sentiment classification using neural network architectures and text preprocessing pipelines.
 
-- **[Word2Vec Sentiment](https://github.com/Alphawastaken/word2vec-ffnn-sentiment-nlp)** — Applied word embeddings and feedforward neural networks to sentiment classification.  
-  ↳ `Word2Vec` `Feature Engineering` `Neural Networks`
+  `Python` `CNN` `RNN` `Deep Learning` `Data Preprocessing` `Model Evaluation`
 
+- **[Word2Vec Sentiment Classification](https://github.com/Alphawastaken/word2vec-ffnn-sentiment-nlp)**  
+  Applied Word2Vec embeddings and feedforward neural networks to develop a text sentiment classification pipeline.
+
+  `Python` `Word2Vec` `FFNN` `NLP` `Feature Engineering`
+
+### Algorithms & Artificial Intelligence
+
+- **[Berkeley AI Pacman](https://github.com/Vaios-Panagiotou/berkeley-ai-pacman-projects)**  
+  Implemented intelligent agents for search, adversarial decision-making, constraint satisfaction, and reinforcement learning.
+
+  `Python` `A* Search` `Minimax` `Expectimax` `CSP` `Reinforcement Learning`
 #### Systems & Algorithms
 
 - **[Vamana Indexing](https://github.com/Vaios-Panagiotou/vamana-indexing)** — Implemented graph-based approximate nearest neighbor search in C++, using multithreading and optimized binary storage for vector indexing and retrieval.  

@@ -39,19 +39,20 @@
   />
 </p>
 
+<hr>
+
 <p align="center">
   Computer Science undergraduate at the National and Kapodistrian
-  University of Athens (NKUA), currently working as a Software Engineer
-  Intern at Renesas Electronics.
-  <br><br>
-  Hands-on experience in C++, Python, software development, automated
-  testing, and machine learning.
-<strong>1st place in two AI-2 DL for NLP 2025
-  Kaggle competitions</strong>:
-  <br>
-  <strong>BERT:</strong> 0.88565 (1st / 174 participants) &nbsp;|&nbsp;
-  <strong>DistilBERT:</strong> 0.86598 (1st / 168 participants).
-  <br><br>
+  University of Athens (NKUA), currently working as a
+  <b>Software Engineer Intern at Renesas Electronics</b>.
+</p>
+
+<p align="center">
+  Hands-on experience in C++, Python, software development,
+  automated testing, and machine learning.
+</p>
+
+<p align="center">
   Interested in systems engineering, algorithms, artificial intelligence,
   and building efficient, reliable software.
 </p>
